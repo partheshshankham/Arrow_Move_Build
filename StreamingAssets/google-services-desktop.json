@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "370949693921",
+    "firebase_url": "https://arrow-out-8e7fb-default-rtdb.firebaseio.com",
+    "project_id": "arrow-out-8e7fb",
+    "storage_bucket": "arrow-out-8e7fb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:370949693921:android:445269cae787ee5a5db2a0",
+        "android_client_info": {
+          "package_name": "com.arrow.game.arrowfy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZ4PqqDp03AL-M_FT_ATLPiH0OgokgJjc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
