@@ -73,7 +73,6 @@
         dataUrl: buildUrl + "/Arrow_Move.data.unityweb",
         frameworkUrl: buildUrl + "/Arrow_Move.framework.js.unityweb",
         codeUrl: buildUrl + "/Arrow_Move.wasm.unityweb",
-        symbolsUrl: buildUrl + "/Arrow_Move.symbols.json.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "Ibrahim multiverse studios",
         productName: "ArrowFy",
@@ -127,6 +126,7 @@
       document.querySelector("#unity-loading-bar").style.display = "block";
 
       var script = document.createElement("script");
+      var gameInstance = null;
       script.src = loaderUrl;
       var myGameInstance = null;
       script.onload = () => {
